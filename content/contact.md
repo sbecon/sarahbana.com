@@ -17,6 +17,7 @@ layout: "single"
 
 **Profiles:**
 - [Google Scholar](https://scholar.google.com/citations?user=Ac7-JAQAAAAJ)
+- [ORCID](https://orcid.org/0000-0002-6761-4862)
 - [GitHub](https://github.com/sbecon)
 - [X / Twitter](https://x.com/sarahhbana)
 - [LinkedIn](https://www.linkedin.com/in/dr-sarah-bana)

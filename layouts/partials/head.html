@@ -22,6 +22,7 @@
 {{ if .IsHome }}
 {{ $sameAs := slice }}
 {{ with .Site.Params.googleScholar }}{{ $sameAs = $sameAs | append . }}{{ end }}
+{{ with .Site.Params.orcid }}{{ $sameAs = $sameAs | append . }}{{ end }}
 {{ with .Site.Params.linkedin }}{{ $sameAs = $sameAs | append . }}{{ end }}
 {{ with .Site.Params.twitter }}{{ $sameAs = $sameAs | append . }}{{ end }}
 {{ with .Site.Params.github }}{{ $sameAs = $sameAs | append . }}{{ end }}
@@ -48,6 +49,7 @@
 {{ if eq .RelPermalink "/bio/" }}
 {{ $sameAs := slice }}
 {{ with .Site.Params.googleScholar }}{{ $sameAs = $sameAs | append . }}{{ end }}
+{{ with .Site.Params.orcid }}{{ $sameAs = $sameAs | append . }}{{ end }}
 {{ with .Site.Params.linkedin }}{{ $sameAs = $sameAs | append . }}{{ end }}
 {{ with .Site.Params.twitter }}{{ $sameAs = $sameAs | append . }}{{ end }}
 {{ with .Site.Params.github }}{{ $sameAs = $sameAs | append . }}{{ end }}

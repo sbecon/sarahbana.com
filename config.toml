@@ -15,6 +15,7 @@ ignoreLogs = ['warning-goldmark-raw-html']
   affiliationUrl = "https://digitaleconomy.stanford.edu/"
   email = "sarah.bana@gmail.com"
   googleScholar = "https://scholar.google.com/citations?user=Ac7-JAQAAAAJ&hl=en&oi=ao"
+  orcid = "https://orcid.org/0000-0002-6761-4862"
   github = "https://github.com/sbecon"
   twitter = "https://x.com/sarahhbana"
   linkedin = "https://www.linkedin.com/in/dr-sarah-bana"
