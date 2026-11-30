@@ -13,8 +13,10 @@ layout: "single"
 
 **Office hours:** LSE students can book office hours with me through the [Student Hub](https://info.lse.ac.uk/current-students/student-hub).
 
+[Bio and headshot](/bio/)
+
 **Profiles:**
-- [Google Scholar](https://scholar.google.com/citations?user=K2mLuEsAAAAJ)
+- [Google Scholar](https://scholar.google.com/citations?user=Ac7-JAQAAAAJ)
 - [GitHub](https://github.com/sbecon)
 - [X / Twitter](https://x.com/sarahhbana)
 - [LinkedIn](https://www.linkedin.com/in/dr-sarah-bana)

@@ -4,7 +4,15 @@ layout: "single"
 description: "Biography of Sarah H. Bana for talks, panels, and press."
 ---
 
-<p class="bio-intro">A ready-to-use biography for talks, panels, introductions, and press. Also available: a <a href="/img/headshot-highres.jpg" download>high-resolution headshot</a>.</p>
+<figure class="bio-portrait">
+  <a href="/img/headshot-full.jpg"><img src="/img/headshot-full.jpg" alt="Portrait of Sarah H. Bana" width="1600" height="2000" loading="lazy"></a>
+  <figcaption>
+    <strong>Portrait</strong>
+    <span>Up-to-date professional photos</span>
+    <a href="/img/headshot-full.jpg" download="sarah-bana-portrait.jpg">Download for web <small>(1600 × 2000, 0.5 MB)</small></a>
+    <a href="/img/headshot-highres.jpg" download="sarah-bana-portrait-print.jpg">Download for print <small>(4800 × 6000, 10 MB)</small></a>
+  </figcaption>
+</figure>
 
 <div class="bio-block">
   <button class="bio-copy" data-target="bio-full" type="button">Copy</button>

@@ -42,6 +42,41 @@
 </script>
 {{ end }}
 
+{{/* BIO PAGE — the same Person record, plus the bio text and full portrait, wrapped in a
+     ProfilePage so crawlers and AI agents can lift the bio and photo directly.
+     The description is read from the #bio-full block in content/bio.md. */}}
+{{ if eq .RelPermalink "/bio/" }}
+{{ $sameAs := slice }}
+{{ with .Site.Params.googleScholar }}{{ $sameAs = $sameAs | append . }}{{ end }}
+{{ with .Site.Params.linkedin }}{{ $sameAs = $sameAs | append . }}{{ end }}
+{{ with .Site.Params.twitter }}{{ $sameAs = $sameAs | append . }}{{ end }}
+{{ with .Site.Params.github }}{{ $sameAs = $sameAs | append . }}{{ end }}
+{{ $person := dict
+  "@type" "Person"
+  "name" .Site.Params.author
+  "url" .Site.BaseURL
+  "jobTitle" .Site.Params.jobTitle
+  "image" (slice (absURL "/img/headshot-full.jpg") (absURL "/img/headshot.jpg"))
+  "worksFor" (dict "@type" "Organization" "name" .Site.Params.employer "url" .Site.Params.employerUrl)
+  "affiliation" (dict "@type" "Organization" "name" .Site.Params.affiliation "url" .Site.Params.affiliationUrl)
+  "sameAs" $sameAs
+}}
+{{ with findRE `(?s)id="bio-full">.*?</div>` .Content 1 }}
+  {{ $bio := index . 0 | replaceRE `^id="bio-full">` "" | plainify | htmlUnescape | strings.TrimSpace }}
+  {{ $person = merge $person (dict "description" $bio) }}
+{{ end }}
+{{ $profile := dict
+  "@context" "https://schema.org"
+  "@type" "ProfilePage"
+  "url" .Permalink
+  "name" (printf "Bio and headshot — %s" .Site.Params.author)
+  "mainEntity" $person
+}}
+<script type="application/ld+json">
+{{ $profile | jsonify (dict "indent" "  ") | safeJS }}
+</script>
+{{ end }}
+
 {{ if and (eq .Section "research") .Params.authors }}
 {{ $authors := slice }}
 {{ range .Params.authors }}{{ $authors = $authors | append (dict "@type" "Person" "name" .) }}{{ end }}

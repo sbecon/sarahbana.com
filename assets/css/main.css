@@ -441,6 +441,31 @@ a:hover { color: var(--light-blue); }
   margin-bottom: 1.75rem;
 }
 
+.bio-portrait {
+  display: flex;
+  gap: 1.5rem;
+  align-items: flex-start;
+  margin: 0 0 1.75rem;
+}
+.bio-portrait img {
+  display: block;
+  width: 200px;
+  height: auto;
+  border-radius: 6px;
+  border: 1px solid #e8e8e8;
+}
+.bio-portrait figcaption {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  font-size: 0.95rem;
+}
+.bio-portrait figcaption span,
+.bio-portrait figcaption small {
+  color: var(--text-secondary);
+}
+.bio-portrait figcaption small { font-size: 0.8rem; }
+
 .bio-block {
   position: relative;
   border: 1px solid #e8e8e8;
@@ -509,6 +534,8 @@ a:hover { color: var(--light-blue); }
   .social-icons { justify-content: center; }
 
   .headshot { width: 140px; height: 140px; }
+
+  .bio-portrait { flex-direction: column; align-items: center; text-align: center; }
 
   .container { padding: 1.5rem 1rem; }
 }
