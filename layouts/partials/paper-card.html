@@ -2,7 +2,7 @@
   <h3 class="paper-title">
     {{ $href := .Params.pdf }}{{ if not $href }}{{ with index .Params.links 0 }}{{ $href = .url }}{{ end }}{{ end }}{{ with $href }}<a href="{{ . }}">{{ $.Title }}</a>{{ else }}{{ .Title }}{{ end }}
   </h3>
-  <p class="paper-authors">{{ delimit .Params.authors ", " }}</p>
+  <p class="paper-authors">{{ partial "authors.html" .Params.authors }}</p>
   <p class="paper-venue">
     <em>{{ .Params.venue }}</em>{{ with .Params.year }}, {{ . }}{{ end }}
   </p>
