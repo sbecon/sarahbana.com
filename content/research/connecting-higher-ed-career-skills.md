@@ -1,6 +1,6 @@
 ---
-title: "Connecting Higher Education to Career Skills"
-authors: ["Hung Chau Kim", "Sarah H. Bana", "Baptiste Bouvier", "Morgan R. Frank"]
+title: "Connecting Higher Education to Workplace Activities and Earnings"
+authors: ["Hung Chau", "Sarah H. Bana", "Baptiste Bouvier", "Morgan R. Frank"]
 venue: "PLOS One"
 status: "published"
 year: 2023
