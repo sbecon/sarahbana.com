@@ -10,5 +10,5 @@ pdf: "/papers/published/connecting-higher-ed-career-skills.pdf"
 links:
   - label: "DOI"
     url: "https://doi.org/10.1371/journal.pone.0282323"
-sort_weight: 5
+sort_weight: 6
 ---

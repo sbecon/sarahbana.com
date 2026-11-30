@@ -10,5 +10,5 @@ pdf: "/papers/published/J Policy Anal Manage - 2020 - Bana - The Impacts of Paid
 links:
   - label: "DOI"
     url: "https://doi.org/10.1002/pam.22242"
-sort_weight: 6
+sort_weight: 8
 ---

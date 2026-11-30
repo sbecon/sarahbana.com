@@ -10,5 +10,5 @@ pdf: "/papers/published/course-skill-atlas.pdf"
 links:
   - label: "DOI"
     url: "https://doi.org/10.1038/s41597-024-03931-8"
-sort_weight: 2
+sort_weight: 4
 ---

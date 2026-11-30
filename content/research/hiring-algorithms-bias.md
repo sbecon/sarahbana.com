@@ -17,5 +17,5 @@ links:
   - label: "Marketplace"
     url: "https://www.marketplace.org/story/2026/05/28/ai-hiring-tools-can-still-have-racial-biases-study-finds"
 featured: 3
-sort_weight: 3
+sort_weight: 2
 ---

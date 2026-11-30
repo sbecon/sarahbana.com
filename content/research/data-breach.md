@@ -10,5 +10,5 @@ pdf: "/papers/published/data-breach.pdf"
 links:
   - label: "DOI"
     url: "https://doi.org/10.25300/MISQ/2024/18352"
-sort_weight: 1
+sort_weight: 3
 ---
