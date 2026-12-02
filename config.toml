@@ -1,5 +1,5 @@
 baseURL = "https://www.sarahbana.com/"
-languageCode = "en-us"
+locale = "en-us"
 title = "Sarah H. Bana"
 paginate = 10
 enableRobotsTXT = true

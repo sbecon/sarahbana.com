@@ -1,7 +1,7 @@
 {{- /* Renders a paper's author list, linking each coauthor to their website when
        data/coauthors.yaml has an entry for that exact name. Names without an entry
        (including Sarah's own) are shown as plain text. */ -}}
-{{- $links := site.Data.coauthors | default dict -}}
+{{- $links := hugo.Data.coauthors | default dict -}}
 {{- range $i, $name := . -}}
   {{- if $i }}, {{ end -}}
   {{- with index $links $name -}}

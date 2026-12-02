@@ -36,7 +36,7 @@
        All files in that folder are the archive; the newest `date` shows here.
        Add news by dropping a new .yaml in data/news/. No box if the folder is empty. */}}
   {{ $news := slice }}
-  {{ range $k, $v := .Site.Data.news }}{{ $news = $news | append $v }}{{ end }}
+  {{ range $k, $v := hugo.Data.news }}{{ $news = $news | append $v }}{{ end }}
   {{ $news = sort $news "date" "desc" }}
   {{ range first 1 $news }}
   {{ $item := . }}
